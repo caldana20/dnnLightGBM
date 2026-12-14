@@ -1,0 +1,4 @@
+Model,Orders NDCG@10,Revenue NDCG@10,Tie accuracy
+Native trees,0.924868,0.910491,0.668757
+Dual trees,0.924651,0.916192,0.726006
+Dual network,0.935536,0.927719,0.734989

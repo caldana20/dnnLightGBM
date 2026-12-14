@@ -1,0 +1,4 @@
+Metric,Primary only,Selected,Change
+Registered NDCG@5,0.967848,0.969784,0.001937
+Casual NDCG@5,0.795477,0.818551,0.023074
+Tie accuracy,0.586510,0.612358,0.025848

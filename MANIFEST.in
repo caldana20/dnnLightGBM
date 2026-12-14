@@ -1,0 +1,3 @@
+recursive-include examples *.ipynb *.py *.csv *.md *.png
+prune examples/.ipynb_checkpoints
+recursive-include examples/models *.onnx *.txt
